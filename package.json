@@ -1,0 +1,24 @@
+{
+  "name": "wetube",
+  "version": "1.0.0",
+  "description": "The best way to watch videos.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/simrok/wetube-reloaded.git"
+  },
+  "license": "MIT",
+  "author": "simrok",
+  "type": "commonjs",
+  "scripts": {
+    "dev": "nodemon --exec babel-node src/server.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^8.1.9",
+    "@babel/node": "^8.1.5",
+    "@babel/preset-env": "^8.1.5",
+    "nodemon": "^3.1.14"
+  }
+}
